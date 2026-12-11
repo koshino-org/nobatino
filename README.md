@@ -1,102 +1,155 @@
-# 🌰 نوبتینو | Nobatino
+**Read the documentation in your language:**
 
-> اپلیکیشن رزرو نوبت آرایشگاه و سالن زیبایی با React Native و Expo
+- 🇬🇧 [English](README.en.md)
+- 🇸🇦 [العربية](README.ar.md)
 
-![React Native](https://img.shields.io/badge/React_Native-0.74-61DAFB?logo=react)
-![Expo](https://img.shields.io/badge/Expo-SDK_51-000020?logo=expo)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript)
-![License](https://img.shields.io/badge/license-MIT-green)
+🌰 نوبتینو | Nobatino
 
-## 📱 درباره‌ی پروژه
+اپلیکیشن رزرو آنلاین نوبت آرایشگاه و سالن زیبایی، توسعه‌یافته با React Native و Expo
 
-نوبتینو یک اپلیکیشن موبایل مدرن برای رزرو آنلاین نوبت آرایشگاه و سالن زیبایی است.
-این پروژه با تمرکز بر **معماری تمیز**، **RTL کامل** و **تجربه‌ی کاربری روان** طراحی و پیاده‌سازی شده است.
+<div align="center">   <img src="assets/screenshots/nobatino-booking-app-koshino.webp" alt="اپلیکیشن نوبتینو – رزرو آنلاین نوبت آرایشگاه و سالن زیبایی با React Native – ساخته‌شده توسط Koshino" width="400" /> </div>
 
-## ✨ امکانات
 
-- 🔐 ورود با شماره موبایل + OTP
-- 🛍 لیست خدمات با کارت‌های ریسپانسیو
-- 👤 انتخاب آرایشگر با امتیاز و تخصص
-- 📅 انتخاب تاریخ و ساعت از تقویم شمسی
-- ✅ تایید و ثبت نوبت با انیمیشن روان
-- 📋 مدیریت نوبت‌ها با فیلتر پیش‌رو / گذشته / همه
-- 🌙 دارک مود خودکار + دستی
-- 📱 ریسپانسیو کامل (موبایل و تبلت)
-- 🇮🇷 RTL کامل با فونت وزیرمتن
-- ♿ دسترس‌پذیری (accessibility) با استانداردهای روز
 
-## 🏗 معماری
 
-```
+
+
+📱 درباره پروژه
+
+نوبتینو یک اپلیکیشن موبایل مدرن برای رزرو آنلاین نوبت آرایشگاه‌ها و سالن‌های زیبایی است.
+
+این پروژه با تمرکز بر معماری تمیز (Clean Architecture)، پشتیبانی کامل از راست‌چین (RTL) و تجربه کاربری روان طراحی و پیاده‌سازی شده است.
+
+✨ امکانات
+
+🔐 ورود با شماره موبایل و کد تأیید یک‌بارمصرف (OTP)
+
+🛍 نمایش خدمات در قالب کارت‌های ریسپانسیو
+
+👤 انتخاب آرایشگر بر اساس امتیاز و تخصص
+
+📅 انتخاب تاریخ و ساعت با استفاده از تقویم شمسی
+
+✅ تأیید و ثبت نوبت همراه با انیمیشن‌های روان
+
+📋 مدیریت نوبت‌ها با فیلترهای آینده، گذشته و همه
+
+🌙 پشتیبانی از حالت تاریک خودکار و دستی
+
+📱 طراحی ریسپانسیو برای موبایل و تبلت
+
+🇮🇷 پشتیبانی کامل از RTL با فونت وزیرمتن
+
+♿ رعایت اصول دسترس‌پذیری (Accessibility)
+
+🏗 معماری پروژه
+
 src/
 ├── app/              # ناوبری و Providerها
-├── core/             # تم، DI، کانفیگ، utility
-├── shared/           # کامپوننت‌های مشترک و hookها
-├── infrastructure/   # لایه‌ی HTTP و Storage
-└── features/         # ماژول‌های دامنه (feature-based)
+├── core/             # تم، تزریق وابستگی، تنظیمات و ابزارهای عمومی
+├── shared/           # کامپوننت‌ها و Hookهای مشترک
+├── infrastructure/   # لایه ارتباطات HTTP و ذخیره‌سازی
+└── features/         # ماژول‌های مستقل مبتنی بر Feature
     ├── auth/
     ├── services/
     ├── booking/
     ├── appointments/
     └── profile/
-```
 
-### اصول طراحی
+اصول طراحی
 
-- **Feature-Based Architecture** — هر feature مستقل و self-contained
-- **Dependency Inversion** — Repositoryها به interface وابسته‌ن، نه پیاده‌سازی
-- **SOLID Principles** در همه‌ی لایه‌ها
-- **Design Patterns**: Repository، Strategy، Factory، Adapter، Compound Components
+Feature-Based Architecture: هر قابلیت در یک ماژول مستقل و خودکفا پیاده‌سازی شده است.
 
-## 🛠 استک فنی
+Dependency Inversion: ریپازیتوری‌ها به Interface وابسته هستند، نه به پیاده‌سازی‌ها.
 
-| لایه | تکنولوژی |
-|------|-----------|
-| Framework | React Native + Expo |
-| زبان | TypeScript (strict) |
-| State | Zustand + TanStack Query |
-| Navigation | React Navigation v6 |
-| فرم | React Hook Form + Zod |
-| انیمیشن | Reanimated 3 |
-| فونت | وزیرمتن (Vazirmatn) |
-| تقویم | react-native-ui-datepicker (Jalali) |
-| تست | Jest + React Native Testing Library |
-| کیفیت | ESLint + Prettier + TypeScript strict |
+SOLID Principles: اصول SOLID در لایه‌های مختلف پروژه رعایت شده‌اند.
 
-## 🚀 نصب و اجرا
+Design Patterns: استفاده از الگوهای Repository، Strategy، Factory، Adapter و Compound Components.
 
-```bash
-# نصب پکیج‌ها
+🛠 استک فنی
+
+لایه
+
+تکنولوژی
+
+Framework
+
+React Native + Expo
+
+زبان برنامه‌نویسی
+
+TypeScript (Strict)
+
+مدیریت وضعیت و داده
+
+Zustand + TanStack Query
+
+ناوبری
+
+React Navigation v6
+
+مدیریت فرم و اعتبارسنجی
+
+React Hook Form + Zod
+
+انیمیشن
+
+Reanimated 3
+
+فونت
+
+Vazirmatn
+
+تقویم
+
+react-native-ui-datepicker (Jalali)
+
+تست
+
+Jest + React Native Testing Library
+
+کیفیت کد
+
+ESLint + Prettier + TypeScript Strict
+
+🚀 نصب و اجرا
+
+ابتدا وابستگی‌های پروژه را نصب کنید:
+
 npm install
 
-# اجرا در حالت توسعه
+سپس سرور توسعه را اجرا کنید:
+
 npx expo start
 
-# اسکن QR Code با اپ Expo Go روی گوشی
-```
+در نهایت، کد QR نمایش‌داده‌شده را با اپلیکیشن Expo Go روی گوشی اسکن کنید.
 
-## 📸 اسکرین‌شات‌ها
+📸 اسکرین‌شات‌ها
 
 <div align="center">
-  <img src="assets/screenshots/services.jpg" width="200" />
-  <img src="assets/screenshots/booking.jpg" width="200" />
-  <img src="assets/screenshots/appointments.jpg" width="200" />
-  <img src="assets/screenshots/profile.jpg" width="200" />
+  <img src="assets/screenshots/nobatino-booking-app-koshino.webp" alt="اسکرین‌شات اپلیکیشن نوبتینو" width="250" />
+  <img src="assets/screenshots/nobatino-booking-app-koshino1.webp" alt="اسکرین‌شات اپلیکیشن نوبتینو" width="250" />
+  <img src="assets/screenshots/nobatino-booking-app-koshino2.webp" alt="اسکرین‌شات اپلیکیشن نوبتینو" width="250" />
+  <img src="assets/screenshots/nobatino-booking-app-koshino3.webp" alt="اسکرین‌شات اپلیکیشن نوبتینو" width="250" />
+  <img src="assets/screenshots/nobatino-booking-app-koshino4.webp" alt="اسکرین‌شات اپلیکیشن نوبتینو" width="250" />
 </div>
 
-## 🧪 تست و کیفیت
+🧪 تست و کیفیت کد
 
-```bash
-# بررسی تایپ‌ها
+بررسی صحت تایپ‌ها:
+
 npm run typecheck
 
-# بررسی کیفیت کد
+بررسی کیفیت کد:
+
 npm run lint
 
-# فرمت خودکار
-npm run format
-```
+فرمت خودکار کدها:
 
-## 📄 لایسنس
+npm run format
+
+📄 مجوز استفاده
+
+این پروژه تحت مجوز MIT منتشر شده است.
 
 MIT © ۱۴۰۳
