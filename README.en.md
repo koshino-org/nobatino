@@ -1,6 +1,6 @@
 **Read the documentation in your language:**
 
-- 🇮🇷 [فارسی](README.fa.md)
+- 🇮🇷 [فارسی](README.md)
 - 🇸🇦 [العربية](README.ar.md)
 
 # 🌰 Nobatino | نوبتینو

@@ -1,7 +1,7 @@
 **Read the documentation in your language:**
 
 - 🇬🇧 [English](README.en.md)
-- 🇮🇷 [فارسی](README.fa.md)
+- 🇮🇷 [فارسی](README.md)
 
 # 🌰 نوبتينو | Nobatino
 

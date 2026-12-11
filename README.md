@@ -1,3 +1,8 @@
+**Read the documentation in your language:**
+
+- 🇬🇧 [English](README.en.md)
+- 🇸🇦 [العربية](README.ar.md)
+
 # 🌰 نوبتینو | Nobatino
 
 > اپلیکیشن رزرو آنلاین نوبت آرایشگاه و سالن زیبایی، توسعه‌یافته با React Native و Expo
